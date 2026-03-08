@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Women Who Changed the World | Search Inspiring Women</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <header>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <h1>Women Who Changed the World</h1>
+      <p class="tagline">Discover the stories of trailblazing women who achieved extraordinary milestones</p>
+      <p class="slogan-hero">Every ceiling she broke became a floor for others.</p>
+    </header>
+
+    <section class="search-section">
+      <div class="search-wrapper">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input 
+          type="text" 
+          id="searchInput" 
+          placeholder="Search by name, field, or achievement (e.g. Kalpana Chawla, astronaut, Nobel Prize...)" 
+          autocomplete="off"
+        >
+        <button type="button" id="clearBtn" class="clear-btn" aria-label="Clear search" title="Clear search">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <p class="search-hint">Try: "space", "India", "Nobel", "first woman"</p>
+      <p class="slogan-search">Search. Discover. Be inspired.</p>
+      <div class="action-buttons">
+        <button type="button" id="randomBtn" class="btn btn-secondary" title="Meet someone inspiring">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+          Discover Random
+        </button>
+      <p class="slogan-random">Let fate pick your inspiration.</p>
+    </div>
+    </section>
+
+    <section class="results-meta">
+      <span id="resultCount"></span>
+      <div class="meta-actions">
+        <select id="sortSelect" class="sort-select" aria-label="Sort results">
+          <option value="default">Sort: Default</option>
+          <option value="name">Name A–Z</option>
+          <option value="field">By Field</option>
+          <option value="year">By Year</option>
+        </select>
+        <button type="button" id="viewFavorites" class="btn btn-ghost" title="View favorites">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span id="favoritesCount">0</span>
+        </button>
+      </div>
+      <div class="filter-tags" id="filterTags"></div>
+    </section>
+
+    <blockquote class="slogan-quote">"She didn't wait for permission—she made history."</blockquote>
+    <section class="results-grid" id="resultsGrid">
+      <!-- Cards rendered by JavaScript -->
+    </section>
+
+    <section class="no-results" id="noResults">
+      <p id="noResultsMessage">No matches found. Try a different search term.</p>
+      <p class="no-results-slogan" id="noResultsSlogan">Behind every milestone, a woman who dared. Keep searching.</p>
+    </section>
+
+    <footer>
+      <p class="footer-slogan">Her story. Your fuel.</p>
+      <p>Celebrating women's achievements on International Women's Day 2026</p>
+      <p class="footer-tagline">Here's to the women who refused to be written out.</p>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
